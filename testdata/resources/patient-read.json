@@ -1,0 +1,25 @@
+{
+    "resourceType": "Patient",
+    "id": "123",
+    "meta": {
+        "lastUpdated": "2026-04-01T12:00:00Z",
+        "profile": [
+            "https://example.org/fhir/StructureDefinition/custom-patient-profile"
+        ]
+    },
+    "identifier": [
+        {
+            "system": "https://example.org/mrn",
+            "value": "MRN-123"
+        }
+    ],
+    "active": true,
+    "name": [
+        {
+            "family": "Example",
+            "given": [
+                "Alice"
+            ]
+        }
+    ]
+}

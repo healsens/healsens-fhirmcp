@@ -1,0 +1,33 @@
+{
+    "resourceType": "Bundle",
+    "type": "searchset",
+    "total": 2,
+    "link": [
+        {
+            "relation": "next",
+            "url": "https://fixture.example/fhir/Observation?page=2"
+        }
+    ],
+    "entry": [
+        {
+            "fullUrl": "https://fixture.example/fhir/Observation/obs-1",
+            "search": {
+                "mode": "match"
+            },
+            "resource": {
+                "resourceType": "Observation",
+                "id": "obs-1",
+                "meta": {
+                    "lastUpdated": "2026-04-02T12:00:00Z"
+                },
+                "status": "final",
+                "subject": {
+                    "reference": "Patient/123"
+                },
+                "code": {
+                    "text": "Body Weight"
+                }
+            }
+        }
+    ]
+}

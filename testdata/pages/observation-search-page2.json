@@ -1,0 +1,27 @@
+{
+    "resourceType": "Bundle",
+    "type": "searchset",
+    "total": 2,
+    "entry": [
+        {
+            "fullUrl": "https://fixture.example/fhir/Observation/obs-2",
+            "search": {
+                "mode": "match"
+            },
+            "resource": {
+                "resourceType": "Observation",
+                "id": "obs-2",
+                "meta": {
+                    "lastUpdated": "2026-04-03T12:00:00Z"
+                },
+                "status": "final",
+                "subject": {
+                    "reference": "Patient/123"
+                },
+                "code": {
+                    "text": "Heart Rate"
+                }
+            }
+        }
+    ]
+}

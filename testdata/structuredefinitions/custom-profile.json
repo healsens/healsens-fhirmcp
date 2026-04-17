@@ -1,0 +1,30 @@
+{
+    "resourceType": "StructureDefinition",
+    "id": "custom-patient-profile",
+    "url": "https://example.org/fhir/StructureDefinition/custom-patient-profile",
+    "name": "CustomPatientProfile",
+    "status": "active",
+    "kind": "resource",
+    "abstract": false,
+    "type": "Patient",
+    "baseDefinition": "http://hl7.org/fhir/StructureDefinition/Patient",
+    "derivation": "constraint",
+    "differential": {
+        "element": [
+            {
+                "path": "Patient"
+            },
+            {
+                "path": "Patient.identifier",
+                "min": 1,
+                "max": "*",
+                "type": [
+                    {
+                        "code": "Identifier"
+                    }
+                ],
+                "isSummary": true
+            }
+        ]
+    }
+}

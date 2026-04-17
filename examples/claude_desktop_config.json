@@ -1,0 +1,11 @@
+{
+    "mcpServers": {
+        "healsens-fhirmcp": {
+            "command": "/absolute/path/to/healsens-fhirmcp/bin/healsens-fhirmcp",
+            "env": {
+                "FHIRMCP_CONFIG": "/absolute/path/to/healsens-fhirmcp/examples/config.yaml",
+                "FHIR_BEARER_TOKEN": "replace-me"
+            }
+        }
+    }
+}

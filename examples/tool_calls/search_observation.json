@@ -1,0 +1,9 @@
+{
+    "resource_type": "Observation",
+    "params": {
+        "subject": [
+            "Patient/123"
+        ]
+    },
+    "count": 20
+}

@@ -1,0 +1,90 @@
+{
+    "resourceType": "CapabilityStatement",
+    "fhirVersion": "4.0.1",
+    "format": [
+        "json"
+    ],
+    "software": {
+        "name": "fixture-fhir",
+        "version": "1.0.0"
+    },
+    "implementation": {
+        "description": "Fixture FHIR R4 server",
+        "url": "https://fixture.example/fhir"
+    },
+    "rest": [
+        {
+            "mode": "server",
+            "resource": [
+                {
+                    "type": "Patient",
+                    "interaction": [
+                        {
+                            "code": "read"
+                        },
+                        {
+                            "code": "search-type"
+                        }
+                    ],
+                    "searchParam": [
+                        {
+                            "name": "identifier",
+                            "type": "token"
+                        }
+                    ],
+                    "operation": [
+                        {
+                            "name": "everything",
+                            "definition": "http://hl7.org/fhir/OperationDefinition/Patient-everything"
+                        }
+                    ]
+                },
+                {
+                    "type": "Observation",
+                    "interaction": [
+                        {
+                            "code": "read"
+                        },
+                        {
+                            "code": "search-type"
+                        }
+                    ],
+                    "searchParam": [
+                        {
+                            "name": "subject",
+                            "type": "reference"
+                        }
+                    ]
+                },
+                {
+                    "type": "StructureDefinition",
+                    "interaction": [
+                        {
+                            "code": "read"
+                        },
+                        {
+                            "code": "search-type"
+                        }
+                    ]
+                },
+                {
+                    "type": "OperationDefinition",
+                    "interaction": [
+                        {
+                            "code": "read"
+                        },
+                        {
+                            "code": "search-type"
+                        }
+                    ]
+                }
+            ],
+            "operation": [
+                {
+                    "name": "expand",
+                    "definition": "http://hl7.org/fhir/OperationDefinition/ValueSet-expand"
+                }
+            ]
+        }
+    ]
+}
